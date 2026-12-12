@@ -4,6 +4,7 @@
 No setup, no backstory: eighty-four tabs held to the end,
 one final instruction about the browser history, and a
 burial request. Standard library only, no network.
+Revised after gate check: ASCII and length window asserted.
 """
 
 import os
